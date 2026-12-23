@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>面談準備 12/23 庄司様・浅黄様</title>
+    <style>
+      :root {
+        --ink: #221714;
+        --blue: #0068b6;
+        --red: #fb4113;
+        --bg: #f6f7f9;
+        --card: #ffffff;
+        --line: #d5dae1;
+        --soft: #e8f1f9;
+        --warn: #fff1ec;
+        --muted: #4a4340;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family:
+          "Noto Sans JP", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+        font-size: 17px;
+        line-height: 1.75;
+      }
+      .wrap {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 28px 16px 60px;
+      }
+      header h1 {
+        font-size: 30px;
+        margin: 0 0 4px;
+        color: var(--blue);
+        line-height: 1.35;
+      }
+      header p {
+        margin: 0;
+        color: var(--muted);
+      }
+      .tag {
+        display: inline-block;
+        font-size: 17px;
+        font-weight: 700;
+        padding: 1px 10px;
+        border-radius: 4px;
+        background: var(--ink);
+        color: #fff;
+        margin-right: 6px;
+      }
+      .tag.red {
+        background: var(--red);
+      }
+      h2 {
+        font-size: 24px;
+        margin: 36px 0 12px;
+        padding-left: 12px;
+        border-left: 6px solid var(--blue);
+        line-height: 1.4;
+      }
+      h3 {
+        font-size: 24px;
+        margin: 0;
+        line-height: 1.4;
+      }
+      h4 {
+        font-size: 18px;
+        margin: 16px 0 6px;
+        color: var(--blue);
+      }
+      .box {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 18px 20px;
+      }
+      .alert {
+        background: var(--warn);
+        border: 2px solid var(--red);
+        border-radius: 10px;
+        padding: 16px 20px;
+      }
+      .alert li {
+        margin: 6px 0;
+      }
+      ul,
+      ol {
+        margin: 6px 0;
+        padding-left: 1.4em;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        overflow: hidden;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--line);
+        vertical-align: top;
+      }
+      th {
+        background: var(--soft);
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      table.tl td:first-child {
+        white-space: nowrap;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        margin: 18px 0;
+        overflow: hidden;
+      }
+      .card-head {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        padding: 14px 20px;
+        background: var(--soft);
+        border-bottom: 1px solid var(--line);
+        flex-wrap: wrap;
+      }
+      .card-head .time {
+        font-size: 24px;
+        font-weight: 700;
+        color: var(--blue);
+        min-width: 88px;
+      }
+      .card-head .who {
+        color: var(--muted);
+        font-size: 17px;
+      }
+      .card-body {
+        padding: 6px 20px 18px;
+      }
+      .conf {
+        font-size: 17px;
+        font-weight: 700;
+        padding: 1px 10px;
+        border-radius: 999px;
+        border: 2px solid var(--blue);
+        color: var(--blue);
+        white-space: nowrap;
+      }
+      .q {
+        background: var(--soft);
+        border-radius: 8px;
+        padding: 10px 14px;
+        font-weight: 700;
+        margin: 6px 0;
+      }
+      .quote {
+        border-left: 4px solid var(--blue);
+        background: #f3f7fb;
+        padding: 8px 14px;
+        margin: 8px 0;
+      }
+      .hyp b {
+        color: var(--red);
+      }
+      .draft {
+        border: 2px dashed var(--blue);
+        border-radius: 10px;
+        padding: 10px 16px;
+        margin: 8px 0;
+      }
+      .src {
+        font-size: 17px;
+        color: var(--muted);
+        overflow-wrap: anywhere;
+      }
+      .src a,
+      .mats a {
+        color: var(--blue);
+        overflow-wrap: anywhere;
+      }
+      .mats li {
+        margin: 4px 0;
+      }
+      code {
+        word-break: break-all;
+      }
+      .ok {
+        color: #11733a;
+        font-weight: 700;
+      }
+      .wait {
+        color: var(--muted);
+        font-weight: 700;
+      }
+      footer {
+        margin-top: 40px;
+        font-size: 17px;
+        color: var(--muted);
+      }
+      @media (max-width: 640px) {
+        header h1 {
+          font-size: 26px;
+        }
+        .card-head .time {
+          font-size: 22px;
+          min-width: auto;
+        }
+        table.tl,
+        table.tl tbody,
+        table.tl tr,
+        table.tl td {
+          display: block;
+          width: 100%;
+        }
+        table.tl tr:first-child {
+          display: none;
+        }
+        table.tl tr {
+          padding: 8px 0;
+          border-bottom: 1px solid var(--line);
+        }
+        table.tl td {
+          border: none;
+          padding: 2px 12px;
+        }
+        table.tl td:first-child {
+          font-weight: 700;
+          color: var(--blue);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <h1>本日 12/23（水）の面談準備<br />Emposy 庄司様・ファニーブレイブ 浅黄様</h1>
+        <p>
+          <span class="tag">社内用</span><span class="tag red">送付しない</span>15:30 庄司様（2回目）／16:00 浅黄様（初回）。どちらも30分・Zoom（作成 2026-12-23）
+        </p>
+      </header>
+
+      <h2>先に見る3点｜15:30 Emposy 庄司様</h2>
+      <div class="alert">
+        <ol>
+          <li><b>庄司様との面談は2回目です。</b>2020年4月17日に、当時大学4年生だった庄司様とコミクスでWeb会議をしています。売り込みのメールを読んだ鈴木さんが「この方、面白そうなので」と橋元さんに日程調整を頼んだのが始まりです。最初の話題に使えます。</li>
+          <li><b>先方の悩みは、採用ページに書いてあります。</b>「開発メンバーが商談や顧客対応を兼務している現状では限界」とあります。出会いを増やす提案の前に、増えた商談を受けられるかを聞いてください。</li>
+          <li><b>前後の予定に間がありません。</b>直前は15:30まで、直後は16:00からです。15:50には次の約束の話に入ってください。</li>
+        </ol>
+      </div>
+
+      <h2>先に見る3点｜16:00 ファニーブレイブ 浅黄様</h2>
+      <div class="alert">
+        <ol>
+          <li><b>今日は「コミクスのサービス紹介」をする約束です。</b>オンリーストーリーのお引き合わせで、浅黄様とは初回です。ただ、すぐに説明へ入らず、先に7分ほど質問してからページを見せてください。</li>
+          <li><b>最初の話題は、浅黄様の営業時代です。</b>同期72人中70位から始まり、のちに全国表彰を3回受けています。何が変わったのかを一つ聞いてから、増やしたい契約の話へ進んでください。</li>
+          <li><b>庄司様との面談から続けて入ります。</b>直前は16:00まで、直後の社内MTGは16:30からです。16:20には次の約束の話に入ってください。</li>
+        </ol>
+      </div>
+
+      <h2>進め方（30分を2件続けて）</h2>
+      <table class="tl">
+        <tr><th>時刻</th><th>すること</th></tr>
+        <tr><td>15:00–15:30</td><td>直前の予定: 生成AI活用顧問の定例（株式会社エージェント様）</td></tr>
+        <tr><td>15:30</td><td>忘年会のお礼と、2020年の話</td></tr>
+        <tr><td>15:33</td><td>先方の話を聞く（下の質問）</td></tr>
+        <tr><td>15:43</td><td>提案ページを画面で見せる。「6つの席」から入る</td></tr>
+        <tr><td>15:50</td><td>お試し参加の回を1つ決める</td></tr>
+        <tr><td>16:00</td><td>ここから浅黄様。ごあいさつと、営業時代の話</td></tr>
+        <tr><td>16:03</td><td>先方の話を聞く（下の質問）</td></tr>
+        <tr><td>16:10</td><td>提案ページを画面で見せ、サービスを紹介する。「6つの相手」から入る</td></tr>
+        <tr><td>16:20</td><td>お試し参加の回を1つ決める</td></tr>
+        <tr><td>16:30–17:00</td><td>直後の予定: 社内MTG（DMの送付）</td></tr>
+      </table>
+
+      <h2>準備の中身</h2>
+      <article class="card">
+        <div class="card-head">
+          <div class="time">15:30</div>
+          <div>
+            <h3>株式会社Emposy</h3>
+            <div class="who">庄司 一慶（しょうじ いっけい）様／取締役COO・共同創業者／30分／2回目</div>
+          </div>
+          <span class="conf">確度 中（事前アンケートなし）</span>
+        </div>
+        <div class="card-body">
+          <h4>お申込のときのコメント</h4>
+          <div class="quote">「エアトリの忘年会でお会いしたEmposyの庄司です。」<br />件名は「情報交換MTG」。相談したいことの記入はありません。</div>
+
+          <h4>これまでの接点</h4>
+          <ul>
+            <li>2020年4月: 庄司様から、サイトの問い合わせを増やすAIのご案内メール。17日にWeb会議（調整は橋元さん）、18日にお礼と「ご検討いただければ」のメール</li>
+            <li>2020年10月: 庄司様から、ホームページ制作サービスのご案内メール</li>
+            <li>2022年5月: 当社の「第3回ものすごいベンチャー展」にお申込。課題は「優秀な人材の採用」「人材の育成・強化」</li>
+            <li>2023年11月: 代表の木谷様から、Quup AIのご案内と協業相談のメール</li>
+            <li>2026年10月: 商談サービス「Biz Offer」に、まるっとERPを新規登録</li>
+          </ul>
+
+          <h4>会社について（公式サイト・2026年12月22日に確認）</h4>
+          <ul>
+            <li>2019年8月設立、東京都港区白金。従業員15名（業務委託を含む）。代表取締役CEOは木谷 真也 様</li>
+            <li>主力は「まるっとERP」。営業・マーケ・案件・勤怠・支払・経営の6シリーズを、会社ごとに1つのシステムへまとめる</li>
+            <li>受託開発も行う。実績は建設会社の予実管理、和牛・乳牛の管理、ヤマダホームのAIアバターなど。民泊も運営</li>
+            <li>庄司様は、営業組織の立ち上げから広報、広告運用まで担当。強みは「集客から商談・受注までを一気通貫で設計できる」こと</li>
+            <li>営業は、執行役員 営業部長の今泉 圭人 様と、執行役員 関西支社長の辻中 拓摩 様も担当。営業職を1名募集中</li>
+          </ul>
+
+          <h4>課題の仮説</h4>
+          <ul class="hyp">
+            <li><b>仮説</b> 足りないのは出会いの数より、商談を進める人かもしれない。根拠は採用ページの「営業に専念できる人材を迎え入れる」</li>
+            <li><b>仮説</b> まるっとERPと大型の開発案件では、会うべき相手が違う。どちらを伸ばすかが決まっていない可能性がある</li>
+            <li><b>仮説</b> 庄司様の側から、まるっとERPの提案や協業の相談が出るかもしれない。2020年と2023年のメールは、どれも先方のサービスのご案内だった</li>
+          </ul>
+
+          <h4>質問</h4>
+          <div class="q">最初の質問:「採用ページに『新規開拓の強化』とありました。いま一番増やしたいのは、まるっとERPのご相談と大型の開発案件の、どちらですか」</div>
+          <ol>
+            <li>新しい商談は、どなたが担当されていますか。月に何件まで増やせますか。</li>
+            <li>いまのお客様とは、紹介・Web・商談サービスのどこで出会うことが多いですか。成約しやすいのはどれですか。</li>
+            <li>6つの席のうち、優先して会いたい方はどなたですか。もう十分つながっている席はありますか。</li>
+            <li>1社あたりの平均の契約額と粗利、成約までの期間はどのくらいですか。</li>
+            <li>会食に出るとしたら、庄司様と木谷様のどちらですか。</li>
+          </ol>
+
+          <h4>聞かれそうなことへの答え（案）</h4>
+          <div class="draft">
+            <ol>
+              <li><b>「商談は保証されますか」</b> 保証はしていません。当社がつくるのは出会いの機会です。</li>
+              <li><b>「建設業の社長は何人いますか」</b> 業種ごとの内訳は、手元の資料にありません。条件を伺って、あとで確かめると答えてください。</li>
+              <li><b>「費用は」</b> ページの「プランと費用」を見せます。採算の表は粗利ではなく売上での比較だと、先に伝えてください。</li>
+              <li><b>「うちのERPを使いませんか」「協業しませんか」</b> その場で決めず、資料をもらって社内で検討すると答えます。</li>
+            </ol>
+            <p>上の4点はAIが書いた案です。コミクスとしての決まった見解ではないので、鈴木さんの言葉に直して使ってください。</p>
+          </div>
+
+          <h4>持ち込む切り口</h4>
+          <p>
+            先に聞き、商談を増やす余力があると分かってから提案します。話の軸は「AIより、業務の困りごとのほうが相手は多い」です。当社の決裁者データベースでは、AIを活用したい方が230人、バックオフィスを効率化したい方が1,752人います。
+          </p>
+          <ul>
+            <li><b>面談のゴール:</b> 経営者会食へのお試し参加を1回決める</li>
+            <li><b>候補の回:</b> 1/18（月）補助金活用、1/26（火）営業組織・売上、2/9（火）協業で売上拡大。いずれも19:00から渋谷</li>
+            <li><b>商談を増やす余力がないとき:</b> 無理に勧めず、税理士・社労士や支援会社など、紹介が続く相手との出会いに話を絞る</li>
+          </ul>
+
+          <h4>持参資料</h4>
+          <ul class="mats">
+            <li><span class="ok">あり</span> 営業支援のご提案ページ: <a href="https://suzuki-commits.github.io/emposy-sales-support-20261223/">公開ページを開く</a>（4プランの料金入り）</li>
+            <li><span class="wait">要確認</span> このページを先方へ送ったかどうか。まだなら、面談中にZoomのチャットで渡せます</li>
+          </ul>
+
+          <p class="src">
+            出典: カレンダーのお申込情報／Gmailの過去のメール（2020〜2026年）／<a href="https://emposy.co.jp/company/">emposy.co.jp</a>（会社概要・メンバー紹介・営業採用、2026年12月22日取得）／決裁者DX課題データベース（2026年11月16日）／AI経営者クラブβ 紹介資料（会食の日程、2026年12月18日）
+          </p>
+        </div>
+      </article>
+<article class="card">
+  <div class="card-head">
+    <div class="time">16:00</div>
+    <div>
+      <h3>株式会社ファニーブレイブ</h3>
+      <div class="who">
+        浅黄 悠氣（あさぎ ゆうき）様／代表取締役／30分／初回
+      </div>
+    </div>
+    <span class="conf">確度 低（アンケートなし）</span>
+  </div>
+  <div class="card-body">
+    <h4>お申込のときのコメント</h4>
+    <div class="quote">
+      記入はありません。オンリーストーリーのお引き合わせメール（12月14日）には、当日の商談内容として「コミクス様よりサービス紹介」とあります。
+    </div>
+
+    <h4>これまでの接点</h4>
+    <ul>
+      <li>
+        12月14日:
+        オンリーストーリーがお引き合わせ。浅黄様が同じ日に16:00の枠を予約
+      </li>
+      <li>
+        12月15日:
+        鈴木さんから「当日はZoomにて、弊社サービスをご紹介させていただきます」と返信
+      </li>
+      <li>
+        それより前のメール、Zoomでの面談、Notionの議事録は見つかりませんでした
+      </li>
+    </ul>
+
+    <h4>会社について（公式サイト・2026年12月22日に確認）</h4>
+    <ul>
+      <li>
+        2024年1月設立、埼玉県和光市。事業はコーチング、企業向けの研修・セミナー、ライフコンサルティング。従業員数の記載はないので、面談で確かめてください
+      </li>
+      <li>
+        中心は経営者と管理職へのコーチング。言葉のやり取りに加えて、イメージワークや呼吸法を使う。期間は3〜12か月で、初回面談60分と体験セッションは無料
+      </li>
+      <li>
+        経営者・管理職の研修は「単発の研修は行いません」と明記。フォローアップと評価まで続ける方針
+      </li>
+      <li>
+        実績は、コーチングが年間200セッション以上、研修・セミナーの受講者が延べ15,000人以上（会社設立前の経歴を含む）
+      </li>
+    </ul>
+
+    <h4>浅黄様の歩み（話の入口に）</h4>
+    <ul>
+      <li>ネクシィーズの営業で同期72人中70位から始まり、のちに全国表彰3回</li>
+      <li>
+        ファイザーでも営業成績の下位20%から全国2位へ。その後、マーケティング部と教育研修部を経験し、バイオベンチャーで教育研修部を立ち上げ
+      </li>
+      <li>
+        転機は「浅黄さんしか提供できない価値って何なんでしょうね」という問いかけ
+      </li>
+      <li>
+        日記を17年続け、2022年に『パパこそ日記をつけなさい』（幻冬舎）を出版。お子さんは3人
+      </li>
+    </ul>
+
+    <h4>課題の仮説</h4>
+    <ul class="hyp">
+      <li>
+        <b>仮説</b>
+        浅黄様お一人で教えているなら、忙しい月ほど新しい出会いが減る。契約が増えても、引き受けられる件数に上限がある
+      </li>
+      <li>
+        <b>仮説</b>
+        登壇の聞き手は多いが、会社の研修を決める立場の人は少ないかもしれない
+      </li>
+      <li>
+        <b>仮説</b> 浅黄様の側から、コーチングや研修のご提案が出るかもしれない
+      </li>
+    </ul>
+
+    <h4>質問</h4>
+    <div class="q">
+      最初の質問:「コーチングと研修では、いまどちらの契約を増やしたいですか」
+    </div>
+    <ol>
+      <li>
+        いまの新しい契約は、紹介・登壇・お問い合わせのどこから生まれていますか。
+      </li>
+      <li>
+        新しい面談やプログラムを、月に何件まで引き受けられますか。講師は浅黄様お一人ですか。
+      </li>
+      <li>1社あたりの契約額と、続く期間はどのくらいが多いですか。</li>
+      <li>ページの「6つの相手」のうち、優先して会いたい方はどなたですか。</li>
+      <li>オンリーストーリーからは、当社についてどのように聞いていますか。</li>
+    </ol>
+
+    <h4>聞かれそうなことへの答え（案）</h4>
+    <div class="draft">
+      <ol>
+        <li>
+          <b>「商談や契約は保証されますか」</b>
+          保証はしていません。当社がつくるのは、決裁者と出会う機会です。
+        </li>
+        <li>
+          <b>「会食でコーチングの営業をしてもよいですか」</b>
+          会食は、人として知り合う場です。売り込むより問いを一つ投げかけ、悩みが出た方を無料の初回面談へお誘いする流れをお勧めします。
+        </li>
+        <li>
+          <b>「どんな人が来ますか」</b>
+          1回10〜15名で、取締役クラスが中心です。業種や役職の約束はできません。
+        </li>
+        <li>
+          <b>「費用は」</b>
+          ページの「プランと費用」を見せます。試算の数字はすべて仮定なので、先方の実数に置き換えて見てもらってください。
+        </li>
+        <li>
+          <b>「御社でもコーチングや研修を受けませんか」</b>
+          その場で決めず、資料をもらって社内で検討すると答えます。
+        </li>
+      </ol>
+      <p>
+        上の5点はAIが書いた案です。コミクスとしての決まった見解ではないので、鈴木さんの言葉に直して使ってください。
+      </p>
+    </div>
+
+    <h4>持ち込む切り口</h4>
+    <p>
+      話の軸は「体験すれば伝わるサービスだから、体験してもらう経営者に会う回数を増やす」です。当社の決裁者データベースでは、人材育成を強化したい方が1,777人、組織マネジメントを強化したい方が635人います（重複があるので足さないでください）。
+    </p>
+    <ul>
+      <li><b>面談のゴール:</b> 経営者会食へのお試し参加を1回決める</li>
+      <li>
+        <b>候補の回（採用・人材育成）:</b>
+        1/14（木）、1/21（木）、2/8（月）、2/18（木）、2/24（水）。いずれも19:00から渋谷
+      </li>
+      <li>
+        <b>もう1つの候補:</b> 2/9（火）19:00のMerone
+        森川社長との共催。スクールやコンサル事業者向けで、協業による売上拡大がテーマです。ページには載せていません
+      </li>
+      <li>
+        <b>引き受けられる件数に余裕がないとき:</b>
+        会う人数を増やす話はせず、士業や経営者コミュニティの主催者など、紹介や登壇が続く相手に話を絞る
+      </li>
+    </ul>
+
+    <h4>持参資料</h4>
+    <ul class="mats">
+      <li>
+        <span class="ok">あり</span> 営業支援のご提案ページ:
+        <a
+          href="https://suzuki-commits.github.io/funnybrave-sales-support-20261223/"
+          >公開ページを開く</a
+        >（4プランの料金入り）
+      </li>
+      <li>
+        <span class="wait">要確認</span>
+        このページを先方へ送ったかどうか。まだなら、面談中にZoomのチャットで渡せます
+      </li>
+      <li>
+        <span class="wait">要確認</span>
+        お名前の漢字。お申込は「悠氣」、公式サイトは「祐樹」です。ページは「悠氣」でそろえています。読みは公式サイトのメール表記からの推定です
+      </li>
+    </ul>
+
+    <p class="src">
+      出典:
+      カレンダーのお申込情報／Gmail（オンリーストーリーのお引き合わせメール、12月14〜15日）／<a
+        href="https://funnybrave.co.jp/"
+        >funnybrave.co.jp</a
+      >（トップ・About・コーチング・研修、2026年12月22日取得）／決裁者DX課題データベース（2026年11月16日）／会食の日程はカレンダー（2026年12月23日に確認）
+    </p>
+  </div>
+</article>
+
+      <h2>面談のあと</h2>
+      <div class="box">
+        <ul>
+          <li>24時間以内に <code>/ml</code> で1行記録する（【面談メモ】番号 / 結果 / 次）。</li>
+          <li>庄司様へのお礼メッセージのひな形は作成済み。浅黄様の分はまだありません。話した内容を送ってもらえれば、空欄を埋めて仕上げる。</li>
+        </ul>
+      </div>
+
+      <footer>
+        <p>
+          作成方法: カレンダー、Gmail、Zoomの履歴を12月23日に確認（浅黄様はNotionも確認）。会社の情報は12月22日に取得した公式サイトの控えを使用。<br />
+          見ていないもの（庄司様）: 2020年のWeb会議に鈴木さんが出席したか、その場で話した内容、2020年のサービスを当社が使ったか、2020年10月と2023年11月の案内に当社が返信したか、会食の空席、お試し参加の費用。Zoomの履歴に庄司様との面談は見つからなかった（2020年はGoogle Meetで開催）。<br />
+          見ていないもの（浅黄様）: オンリーストーリーが当社をどう説明したか、社内の体制と講師の人数、いまの契約数と契約額、会食の空席、お試し参加の費用。<br />
+          このページは社内用です。先方へ送付しません。価格は載せていません。
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
